@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "843488874919",
+    "project_id": "leaflux-8ba09",
+    "storage_bucket": "leaflux-8ba09.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:843488874919:android:b641ff5b187fc71cff6682",
+        "android_client_info": {
+          "package_name": "com.example.miniproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAUIxt0dEpHRI1Jvo3C2JtVz3opuE4U6c0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

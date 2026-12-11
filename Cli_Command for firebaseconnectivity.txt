@@ -1,0 +1,41 @@
+install node js
+create flutter project 
+
+
+create new firebae project
+install Flutter Packages from dart pub dev: 
+firebase core
+firebase auth
+firebase database
+cloud_firestore
+
+
+install firebase cli by using the command:
+   npm install -g firebase-tools
+
+login to firebase by using cmd:
+
+   firebase login
+ if already login with another account:
+  firebase logout
+
+
+
+
+activate flutterfire_cli:
+
+     dart pub global activate flutterfire_cli ( you can see this command on firebase dashboard when you create the project firebase)
+
+
+
+add path enviromint variable because it can store flutterfire in this path C:\Users\urooj\AppData\Local\Pub\Cache\bin
+
+
+
+open project terminal run command 
+  flutterfire configure
+  select your project and press enter
+
+
+
+
